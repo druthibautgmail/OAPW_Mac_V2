@@ -2,7 +2,7 @@
 
 **OAPW** is a real-time Digital Signal Processing (DSP) application for macOS that performs **Recursive Ambiophonic Crosstalk Elimination (RACE)**. It cancels the interaural crosstalk that occurs when a stereo recording is played over two loudspeakers, which widens the soundstage and sharpens the localization of instruments and voices.
 
-The band split around the RACE stage uses phase-linear FIR filters computed with the Fast Fourier Transform (FFT). Unlike conventional IIR crossovers, these filters add no phase distortion at the crossover frequencies, so the RACE-processed band and the untouched bass and treble recombine cleanly.
+The band split around the RACE stage uses phase-linear FIR filters computed within the Fast Fourier Transform (FFT) mathematical framework. Unlike conventional IIR crossovers, these filters add no phase distortion at the crossover frequencies, so the RACE-processed band and the untouched bass and treble recombine cleanly.
 
 OAPW combines a **C++17 DSP engine** (64-bit double precision) with a native **SwiftUI** user interface. The DSP core is the same as in the Raspberry Pi version of OAPW_Player (V21.1).
 
